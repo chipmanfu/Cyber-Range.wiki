@@ -12,7 +12,7 @@ The CyberRange is designed to emulate a “fake internet” environment with a f
 * **RootDNS** - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
 * **CA-Server** - Provides SSL certs for grayspace web servers and the ability to code-sign binaries.  This will simulate a real world trusted Certificate Authority.  To do this, you just need to import its root and intermediate certificates into your target domain's trust store.  There is a how-to guide for this in the CyberRange documentation located in the CyberRange at www.redbook.com.  
 * **SI-Router** - This will provide public IP routing for the simulated internet as well as the connection point for target domains.
-* **IA-Proxy **- This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
+* **IA-Proxy**- This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
 * **AdminNet-DHCP** - This will provide IPs for all VM’s secondary NICs.
 * **Web-Services** - This VM will run the following common grayspace services in docker containers.
 * **dropbox.com** - This is an owncloud server to simulate an internet file sharing service.
