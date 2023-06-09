@@ -1,5 +1,5 @@
 Build a Ubuntu 22 Server VM
-* VM Name:  IA-Proxy
+* VM Name:  IA_Proxy
 * OS Image to use: ubuntu- 22.04.1-live-server-amd64.iso
 * Guest OS Family: linux
 * Guest OS version: Ubuntu (x64)
