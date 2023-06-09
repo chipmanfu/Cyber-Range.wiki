@@ -1,34 +1,35 @@
-# Requirements:
+## Requirements:
 * Hypervisor (instructs are based on ESXI)
 * Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
 * Commercial internet connection
 
-Overview
+## Overview
 This guide is designed to walk through installing the CyberRange.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  Additionally, the CyberRange is designed to automate Red Team or Opposing Forces (OPFOR) infrastructure builds.  There are several opinions on what the difference is between Red Team and OPFOR and rather than get into, I’ll be using the term OPFOR from here onward.  
 
 The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks.  There are systems built into to help automate attack infrastructure system builds like redirectors, cobalt strike teamservers, phishing attacks, and payload hosting.  Additionally there are features to help generate Traffic to assist in creating a more realistic environment.  The CyberRange doesn’t provide a target domain, but provides the connection points and instructions on how to connect one.  Target Domains connect to the CyberRange the a similar fashion as any company or organization connects their network to the real internet.  It should have an edge router or firewall with a public IP and several systems behind a NAT.  
 
-To start off, here is a brief summary of the VM’s that make up the CyberRange. 
-RootDNS - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
-CA-Server - Provides SSL certs for grayspace web servers and the ability to code-sign binaries.  This will simulate a real world trusted Certificate Authority.  To do this, you just need to import its root and intermediate certificates into your target domain's trust store.  There is a how-to guide for this in the CyberRange documentation located in the CyberRange at www.redbook.com.  
-SI-Router - This will provide public IP routing for the simulated internet as well as the connection point for target domains.
-IA-Proxy - This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
-AdminNet-DHCP - This will provide IPs for all VM’s secondary NICs.
-Web-Services - This VM will run the following common grayspace services in docker containers.
-dropbox.com - This is an owncloud server to simulate an internet file sharing service.
-pastebin.com - This is a hastebin server to simulate real world pastebin.com usage.
-redbook.com - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
-Traffic-EmailGen - This is a specialized VM designed to send emails from various domains to users in a target domain.
-Traffic-WebHost - This is a specialized VM designed to host 100 websites as browsing targets for Target domain traffic simulation agents.
-Kali-XX - This is the standard kali distro.  You will probably want a few of these, as well as a windows based VM for exploit tool development like commando or flareVM for example.  There are several guides online that explain how to build this, so this guide will only include building a Kali VM to cover the need for 2 NICs on the VM to enable real internet access and to also use the Kali for build validation purposes.  The XX is for numbering assuming you’ll have more than one of these.
-NRTS-XX - Stands for “Not Red Team Server’.  This is a multi-use OPFOR infrastructure box that provides Cobalt Strike teamservers, redirectors, payload hosting, phishing, and OPFOR DNS registration management.  The XX is for numbering assuming this system will be cloned for multiple users.
+## VM’s that make up the CyberRange. 
+* **RootDNS** - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
+* **CA-Server** - Provides SSL certs for grayspace web servers and the ability to code-sign binaries.  This will simulate a real world trusted Certificate Authority.  To do this, you just need to import its root and intermediate certificates into your target domain's trust store.  There is a how-to guide for this in the CyberRange documentation located in the CyberRange at www.redbook.com.  
+* **SI-Router** - This will provide public IP routing for the simulated internet as well as the connection point for target domains.
+* **IA-Proxy **- This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
+* **AdminNet-DHCP** - This will provide IPs for all VM’s secondary NICs.
+* **Web-Services** - This VM will run the following common grayspace services in docker containers.
+* **dropbox.com** - This is an owncloud server to simulate an internet file sharing service.
+* **pastebin.com** - This is a hastebin server to simulate real world pastebin.com usage.
+* **redbook.com** - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
+* **Traffic-EmailGen** - This is a specialized VM designed to send emails from various domains to users in a target domain.
+* **Traffic-WebHost** - This is a specialized VM designed to host 100 websites as browsing targets for Target domain traffic simulation agents.
+* **Kali-XX **- This is the standard kali distro.  You will probably want a few of these, as well as a windows based VM for exploit tool development like commando or flareVM for example.  There are several guides online that explain how to build this, so this guide will only include building a Kali VM to cover the need for 2 NICs on the VM to enable real internet access and to also use the Kali for build validation purposes.  The XX is for numbering assuming you’ll have more than one of these.
+* **NRTS-XX** - Stands for “Not Red Team Server’.  This is a multi-use OPFOR infrastructure box that provides Cobalt Strike teamservers, redirectors, payload hosting, phishing, and OPFOR DNS registration management.  The XX is for numbering assuming this system will be cloned for multiple users.
 
 Once you’ve built the CyberRange, you can add whatever you want to the CyberRange Greyspace, for example you will probably want several Kali, Flare, or Commando VMs for your OPFOR team or maybe you want to add some dynamic website or additional “simulated internet” services. 
 
 
 
 
-Build Instructions (This guide is designed for VMware ESXI, however it should be fairly straightforward to modify this guide for use with other virtualization solutions.)
+## Build Instructions 
+(This guide is designed for VMware ESXI, however it should be fairly straightforward to modify this guide for use with other virtualization solutions.)
 
 Build out the following VMware port groups on the ESXI server that will contain the CyberRange.
 AdminNet - Used for real internet access within the range as well as administrative tasks.
