@@ -1,6 +1,6 @@
 Welcome to the Cyber-Range wiki!
 
-This wiki provides instructions for installing the CyberRange.  The documentation for the CyberRange exists on a bookstack within the cyber range.  The instructions are;
+This wiki provides instructions for installing the CyberRange.  The documentation for the CyberRange exists on a bookstack within the cyber range.  The installation instructions are below;
 
 [CyberRange Installation Guide](https://github.com/chipmanfu/Cyber-Range/wiki/(0)-CyberRange-Installation-Guide)
 
