@@ -1,51 +1,39 @@
 Build a Vyos router VM
-* VM name: AdminNet-DHCP
-* OS Image to use: vyos-rolling-latest.iso
-* Guest OS Family: linux
-* Guest OS version: Debian GNU/Linux 11 (64-bit)
-* Hardware settings:  1 CPU / 2GB RAM / 16 GB HD  / 1 NIC
-     * Set the Network Adaptor 1:  “AdminNet”
+* VM name: **AdminNet-DHCP**
+* OS Image to use: **vyos-rolling-latest.iso**
+* Guest OS Family: **linux**
+* Guest OS version: **Debian GNU/Linux 11 (64-bit)**
+* Hardware settings:  **1 CPU / 2GB RAM / 16 GB HD  / 1 NIC**
+     * Set the Network Adaptor 1:  “**AdminNet**”
 
-Then start the VM, connect the ISO via CD-ROM and install vyos.
-
+Then start the VM, connect the ISO via CD-ROM and install vyos. <br>
 During install, accept all defaults.  Defaults are shown in [ ], just press enter to accept.
 
 ## VYOS initial set up
 Login with default creds  user: vyos  password: vyos
 
 The vyos live install we just did is temporary, we need to make the install permanent.
-To do this, run the following.
-
-    `install image`
- 
-
-Except all defaults until you reach “This will destroy all data ..”, enter yes here.
-
+To do this, run the following. <br>
+    `install image` <br>
+Except all defaults until you reach “_This will destroy all data .._”, enter **yes** here. <br>
 Then it will ask some more questions, just accept all defaults, until the password request.
 
 Use: toor for the password.
 
-Then accept defaults.  
-
-When it’s finished, disconnect the ISO from the CD-rom, then do the following to reboot the server.
-
-     `shutdown -r now`
-
+Then accept defaults. <br>
+When it’s finished, disconnect the ISO from the CD-rom, then do the following to reboot the server. <br>
+     `shutdown -r now` <br>
 After the reboot, log back in using user: vyos and password: toor
 
 ### VYOS configuration
-At the $ prompt, do the following to get into configuration mode.
-
-     `configure`
-
-At the # prompt, we’ll start setting the configuration. 
-
+At the $ prompt, do the following to get into configuration mode. <br>
+     `configure` <br>
+At the # prompt, we’ll start setting the configuration. <br>
     `set interfaces ethernet eth0 address 172.30.0.1/21
      set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21
      set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21 range 1 start 172.30.0.3
      set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21 range 1 stop 172.30.7.253
      commit
      save
-     exit`
-
+     exit` <br>
 This completes the configuration of the AdminNet-DHCP server.
