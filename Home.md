@@ -4,7 +4,9 @@ This wiki provides instructions for installing the CyberRange.  The documentatio
 
 [CyberRange Installation Guide](https://github.com/chipmanfu/Cyber-Range/wiki/(0)-CyberRange-Installation-Guide)
 
-This covers Pre-Reqs and gives and overview to include the order in which to build the VM's.  Then below is a wiki page for installation instructions for each of the 10 VM's needed for the CyberRange Environment.
+* This covers Pre-Reqs and gives and overview to include the order in which to build the VM's.  Then below is a wiki page for installation instructions for each of the 10 VM's needed for the CyberRange Environment.
+
+Below are installations instructions for each of the VM's that make up the CyberRange.
 
 [Build Order 1  - AdminNet_DCHP Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(01)-AdminNet_DHCP-Build-Instructions)
 
