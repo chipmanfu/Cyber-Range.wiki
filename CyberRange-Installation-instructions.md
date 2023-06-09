@@ -1,6 +1,4 @@
-CyberRange Installation instructions
-
-Requirements:
+# Requirements:
 Hypervisor (instructs are based on ESXI)
 Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
 Commercial internet connection
