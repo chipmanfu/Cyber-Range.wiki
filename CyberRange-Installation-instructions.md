@@ -4,9 +4,9 @@
 * Commercial internet connection
 
 ## Overview
-This guide is designed to walk through installing the CyberRange.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  Additionally, the CyberRange is designed to automate Red Team or Opposing Forces (OPFOR) infrastructure builds.  There are several opinions on what the difference is between Red Team and OPFOR and rather than get into, I’ll be using the term OPFOR from here onward.  
+This guide is designed to walk through installing the CyberRange.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  Additionally, the CyberRange is designed to automate Red Team or Opposing Forces (OPFOR) infrastructure builds.  There are several opinions on what the difference is between Red Team and OPFOR and rather than get into, I’ll just use the term OPFOR from here onward for... reasons.  
 
-The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks.  There are systems built into to help automate attack infrastructure system builds like redirectors, cobalt strike teamservers, phishing attacks, and payload hosting.  Additionally there are features to help generate Traffic to assist in creating a more realistic environment.  The CyberRange doesn’t provide a target domain, but provides the connection points and instructions on how to connect one.  Target Domains connect to the CyberRange the a similar fashion as any company or organization connects their network to the real internet.  It should have an edge router or firewall with a public IP and several systems behind a NAT.  
+The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks.  There are systems built-in to help automate attack infrastructure systems like redirectors, cobalt strike teamservers, phishing attacks, and payload hosts.  Additionally there are features to help generate Traffic to assist in creating a more realistic environment.  The CyberRange doesn’t provide a target domain, but provides the connection points and instructions on how to connect one.  Target Domains connect to the CyberRange the a similar fashion as any company or organization connects their network to the real internet.  It should have an edge router or firewall with a public IP and several systems behind a NAT.  
 
 ## VM’s that make up the CyberRange. 
 * **RootDNS** - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
@@ -20,7 +20,7 @@ The CyberRange is designed to emulate a “fake internet” environment with a f
 * **redbook.com** - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
 * **Traffic-EmailGen** - This is a specialized VM designed to send emails from various domains to users in a target domain.
 * **Traffic-WebHost** - This is a specialized VM designed to host 100 websites as browsing targets for Target domain traffic simulation agents.
-* **Kali-XX **- This is the standard kali distro.  You will probably want a few of these, as well as a windows based VM for exploit tool development like commando or flareVM for example.  There are several guides online that explain how to build this, so this guide will only include building a Kali VM to cover the need for 2 NICs on the VM to enable real internet access and to also use the Kali for build validation purposes.  The XX is for numbering assuming you’ll have more than one of these.
+* **Kali-XX** - This is the standard kali distro.  You will probably want a few of these, as well as a windows based VM for exploit tool development like commando or flareVM for example.  There are several guides online that explain how to build this, so this guide will only include building a Kali VM to cover the need for 2 NICs on the VM to enable real internet access and to also use the Kali for build validation purposes.  The XX is for numbering assuming you’ll have more than one of these.
 * **NRTS-XX** - Stands for “Not Red Team Server’.  This is a multi-use OPFOR infrastructure box that provides Cobalt Strike teamservers, redirectors, payload hosting, phishing, and OPFOR DNS registration management.  The XX is for numbering assuming this system will be cloned for multiple users.
 
 Once you’ve built the CyberRange, you can add whatever you want to the CyberRange Greyspace, for example you will probably want several Kali, Flare, or Commando VMs for your OPFOR team or maybe you want to add some dynamic website or additional “simulated internet” services. 
@@ -46,31 +46,35 @@ Below is an overview of the build order, certain things need to be built first f
 
 **Build order**
 First we’ll build the IA-proxy, AdminNet-DHCP, and a Kali server.  Once these are built, the installation of the remaining servers will utilize the IA-proxy to access the real internet.
-AdminNet-DHCP
-IA-Proxy
-Kali
-		Next, we build the SI-router to handle routing for the remaining servers.
-SI-Router
+1. AdminNet-DHCP
+2. IA-Proxy
+3. Kali
+
+Next, we build the SI-router to handle routing for the remaining servers.
+4. SI-Router
+
 Then the Root DNS server
-Root DNS
+5. Root DNS
+
 Then the Certificate Authority so we can create the SSL certs needed for other builds.
-CA Server 
+6. CA Server 
+
 From here you can build out the rest in any order.  For simplicity, this guide will build them in the following order;
-Web-Services
-NRTS
-Traffic-EmailGen
-Traffic-Webhost
+* Web-Services
+* NRTS
+* Traffic-EmailGen
+* Traffic-Webhost
 	
 
-AdminNet-DHCP Build instructions (1)
+# AdminNet-DHCP Build instructions (1)
 
 Build a Vyos router VM
-VM name: AdminNet-DHCP
-OS Image to use: vyos-rolling-latest.iso
-Guest OS Family: linux
-Guest OS version: Debian GNU/Linux 11 (64-bit)
-Hardware settings:  1 CPU / 2GB RAM / 16 GB HD  / 1 NIC
-Set the Network Adaptor 1:  “AdminNet”
+* VM name: AdminNet-DHCP
+* OS Image to use: vyos-rolling-latest.iso
+* Guest OS Family: linux
+* Guest OS version: Debian GNU/Linux 11 (64-bit)
+* Hardware settings:  1 CPU / 2GB RAM / 16 GB HD  / 1 NIC
+* * Set the Network Adaptor 1:  “AdminNet”
 
 Then start the VM, connect the ISO via CD-ROM and install vyos.
 During install, accept all defaults.  Defaults are shown in [ ], just press enter to accept.
