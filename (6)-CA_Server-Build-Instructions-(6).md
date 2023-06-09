@@ -1,5 +1,5 @@
 Build a Ubuntu 22 Server VM
-	VM name:  CAServer
+	VM name:  CA_Server
 OS Image to use: ubuntu- 22.04-live-server-amd64.iso
 Guest OS Family: linux
 Guest OS version: Ubuntu (x64)
