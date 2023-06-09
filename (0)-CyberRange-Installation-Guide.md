@@ -15,9 +15,9 @@ The CyberRange is designed to emulate a “fake internet” environment with a f
 * **IA-Proxy**- This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
 * **AdminNet-DHCP** - This will provide IPs for all VM’s secondary NICs.
 * **Web-Services** - This VM will run the following common grayspace services in docker containers.
-* **dropbox.com** - This is an owncloud server to simulate an internet file sharing service.
-* **pastebin.com** - This is a hastebin server to simulate real world pastebin.com usage.
-* **redbook.com** - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
+     * **dropbox.com** - This is an owncloud server to simulate an internet file sharing service.
+     * **pastebin.com** - This is a hastebin server to simulate real world pastebin.com usage.
+     * **redbook.com** - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
 * **Traffic-EmailGen** - This is a specialized VM designed to send emails from various domains to users in a target domain.
 * **Traffic-WebHost** - This is a specialized VM designed to host 100 websites as browsing targets for Target domain traffic simulation agents.
 * **Kali-XX** - This is the standard kali distro.  You will probably want a few of these, as well as a windows based VM for exploit tool development like commando or flareVM for example.  There are several guides online that explain how to build this, so this guide will only include building a Kali VM to cover the need for 2 NICs on the VM to enable real internet access and to also use the Kali for build validation purposes.  The XX is for numbering assuming you’ll have more than one of these.
