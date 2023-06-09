@@ -37,9 +37,9 @@ Build out the following VMware port groups on the ESXI server that will contain 
 * **Grayspace** - Used for most things, simulated internet.
 * **ServicesNet** - Used for core simulated internet services.
 * **RangeWAN** - Used for connecting to a target domains.
-Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your Target Domain assuming it resides on another ESXI server.
+     * Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your Target Domain assuming it resides on another ESXI server.
 * **InternetOut** - Provides internet access to the AdminNet through a proxy.  
-Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your ISP internet connection. 
+     * Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your ISP internet connection. 
 
 ## Building the VMs.
 Below is an overview of the build order, certain things need to be built first for other things to work.
