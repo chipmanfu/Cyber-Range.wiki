@@ -32,17 +32,19 @@ Once you’ve built the CyberRange, you can add whatever you want to the CyberRa
 (This guide is designed for VMware ESXI, however it should be fairly straightforward to modify this guide for use with other virtualization solutions.)
 
 Build out the following VMware port groups on the ESXI server that will contain the CyberRange.
-AdminNet - Used for real internet access within the range as well as administrative tasks.
-Grayspace - Used for most things, simulated internet.
-ServicesNet - Used for core simulated internet services.
-RangeWAN - Used for connecting to a target domains.
+
+* **AdminNet** - Used for real internet access within the range as well as administrative tasks.
+* **Grayspace** - Used for most things, simulated internet.
+* **ServicesNet** - Used for core simulated internet services.
+* **RangeWAN** - Used for connecting to a target domains.
 Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your Target Domain assuming it resides on another ESXI server.
-InternetOut - Provides internet access to the AdminNet through a proxy.
+* **InternetOut** - Provides internet access to the AdminNet through a proxy.  
 Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your ISP internet connection. 
 
-Building the VMs.
+## Building the VMs.
 Below is an overview of the build order, certain things need to be built first for other things to work.
-Build order
+
+**Build order**
 First we’ll build the IA-proxy, AdminNet-DHCP, and a Kali server.  Once these are built, the installation of the remaining servers will utilize the IA-proxy to access the real internet.
 AdminNet-DHCP
 IA-Proxy
