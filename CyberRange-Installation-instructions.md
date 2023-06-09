@@ -1,7 +1,7 @@
 # Requirements:
-Hypervisor (instructs are based on ESXI)
-Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
-Commercial internet connection
+* Hypervisor (instructs are based on ESXI)
+* Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
+* Commercial internet connection
 
 Overview
 This guide is designed to walk through installing the CyberRange.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  Additionally, the CyberRange is designed to automate Red Team or Opposing Forces (OPFOR) infrastructure builds.  There are several opinions on what the difference is between Red Team and OPFOR and rather than get into, I’ll be using the term OPFOR from here onward.  
