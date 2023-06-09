@@ -51,12 +51,15 @@ First we’ll build the IA-proxy, AdminNet-DHCP, and a Kali server.  Once these 
 3. Kali
 
 Next, we build the SI-router to handle routing for the remaining servers.
+
 4. SI-Router
 
 Then the Root DNS server
+
 5. Root DNS
 
 Then the Certificate Authority so we can create the SSL certs needed for other builds.
+
 6. CA Server 
 
 From here you can build out the rest in any order.  For simplicity, this guide will build them in the following order;
