@@ -1,23 +1,25 @@
-Build a Ubuntu 22 Server VM
-VM Name: Traffic-Webhost
-OS Image to use: ubuntu- 22.04-live-server-amd64.iso
-Hardware settings:  1 CPU / 2GB RAM / 80 GB HD  / 2 NIC
-Guest OS Family: linux
-Guest OS version: Ubuntu (x64)
-Set the Network Adaptor 1:  “AdminNet”
-Set the Network Adaptor 2:  “ServicesNet”
+### Build a Ubuntu 22 Server VM
+* VM Name: **Traffic-Webhost**
+* OS Image to use: **ubuntu-22.04-live-server-amd64.iso**
+* Guest OS Family: **linux**
+* Guest OS version: **Ubuntu (x64)**
+* Hardware settings:  **1 CPU / 2GB RAM / 80 GB HD  / 2 NIC**
+     * Add 1 Network Adapter
+          * Set the Network Adaptor 1:  “**AdminNet**”
+          * Set the Network Adaptor 2:  “**ServicesNet**”
 
-During install, accept all defaults, only add OpenSSH during install.
-Your name: user
-Server name: ca-proxy
-Username: user
-Password: toor
-After the install finishes, disconnect the iso, reboot and log in as User.
+During install, accept all defaults, only add **OpenSSH** during install. Also use the following for initial values; <br>
+* Your name: **user**
+* Server name: **traffic-webhost**
+* Username: **user**
+* Password: **toor**
 
-Then from the commandline, we’ll pull the github in
-	sudo bash
-	passwd
-ip a			# Take note of the first interfaces IP, should be like 172.30.0.x
+After the install finishes, disconnect the iso, reboot and log in as User. <br>
+
+Then from the commandline, we’ll set the root password and get the AdminNet IP. <br>
+`sudo bash`
+	`passwd`
+`ip a`			# Take note of the first interfaces IP, should be like 172.30.0.x
 
   Copy the Cyber-Range folder from the IA-Proxy to the Traffic-Webhost server
 On the IA-Proxy VM
