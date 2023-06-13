@@ -43,7 +43,7 @@ Open a terminal as root. (**NOTE**: you should be on the IA-Proxy VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`scp -r Scripts/ vyos@172.30.7.254:/home/vyos` <br>
 
 
-### On the SI-Router box
+**On the SI-Router** <br>
 We'll run the config Scripts on SI-Router <br>
 Open a terminal as root. (**Note**: you should now be back on the SI-Router VM)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/vyos/Scripts`
