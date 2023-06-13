@@ -29,7 +29,7 @@ Open a terminal as root. (**NOTE**: You should be on the IA-Proxy VM) <br>
 Run the following. (NOTE: You should now be back on the Traffic-EmailGen VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user/Cyber-Range` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./ubuntubuild.sh` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**6) Traffic-Gen**" server, then enter “**y**” to confirm. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**6) Traffic-EmailGen**" server, then enter “**y**” to confirm. <br>
 	
 When it finishes, reboot <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`shutdown -r now` <br>
