@@ -8,7 +8,7 @@
           * Set the Network Adaptor 1:  “**AdminNet**”
           * Set the Network Adaptor 2:  “**ServicesNet**”
 
-During install, accept all defaults, only add **OpenSSH** during install. <br>
+During install, accept all defaults, only add **OpenSSH** during install. Also use the following for initial server set up values;<br>
 * Your name:  **user**
 * Server name: **ia-proxy**
 * Username: **user**
@@ -30,7 +30,7 @@ Open a terminal as root. (NOTE: you should be on the IA-Proxy VM) <br>
 After the snapshot continue on. (NOTE: you should be back on the RootDNS VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user/Cyber-Range`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./ubuntubuild.sh` <br>
-At the script menu select “2” - RootDNS, and enter “y” to confirm. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;At the script menu select “**2) RootDNS**", and enter “**y**” to confirm. <br>
 
 When it finishes, validate by doing the following <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`service bind9 status` <br>
