@@ -1,38 +1,39 @@
 ### Build a Vyos router VM
-VM name:  SI-Router
-OS Image to use: vyos-rolling-latest.iso
-Guest OS Family: linux
-Guest OS version: Debian GNU/Linux 11 (64-bit)
-Hardware settings:  1 CPU / 4GB RAM / 16 GB HD  / 4 NIC
-Add 3 additional Network Adapters
-Set Network Adaptor 1:  “AdminNet”
-Set Network Adaptor 2: “ServicesNet”
-Set Network Adaptor 3: “GraySpace”
-Set Network Adaptor 4: “RangeWAN”    
-	Then start the VM, connect the ISO via CD-ROM and install vyos.
+* VM name:  **SI-Router**
+* OS Image to use: **vyos-rolling-latest.iso**
+* Guest OS Family: **linux**
+* Guest OS version: **Debian GNU/Linux 11 (64-bit)**
+* Hardware settings:  **1 CPU / 4GB RAM / 16 GB HD  / 4 NIC**
+     * Add 3 additional Network Adapters
+          * Set Network Adaptor 1:  **“AdminNet”**
+          * Set Network Adaptor 2: **“ServicesNet”**
+          * Set Network Adaptor 3: **“GraySpace”**
+          * Set Network Adaptor 4: **“RangeWAN”** 
+	
+Then start the VM, connect the ISO via CD-ROM and install vyos.
 During install, accept all defaults.  Defaults are shown in [ ], just press enter to accept.
 
-VYOS initial set up
-Login with default creds  user: vyos  password: vyos
-Next we need to install the image, the vyos iso install is live only, to make the install permanent we need to do the following.
-install image
-Except all defaults until you reach “This will destroy all data ..”, enter yes here.
-	Then it will ask some more questions, just accept all defaults, until password request.
-	Use: toor for the password.
-Then accept defaults.  
-When it’s finished, you need to reboot, remove the iso from the CD-rom before you do this.  Reboot with the following
-shutdown -r now
-After the reboot, log back in using user: vyos password: toor.
+### VYOS initial set up
+Login with default creds  user: **vyos**  password: **vyos**
+Next we need to install the image, the vyos iso install is live only, to make the install permanent we need to do the following. <br>
+`install image` <br>
+Except all defaults until you reach “_This will destroy all data .._”, enter **yes** here. <br>
+Then it will ask some more questions, just accept all defaults, until password request. <br>
+Use: **toor** for the password. <br>
+Then accept defaults.  <br>
+When it’s finished, you need to reboot, remove the iso from the CD-rom before you do this.  Reboot with the following <br>
+`shutdown -r now` <br>
+After the reboot, log back in using user: **vyos** password: **toor**.
 
-VYOS configuration
-At the $ prompt, do the following to get into configuration mode. 
-configure
-At the # prompt, we’ll start setting the configuration, we'll set up the AdminNet first manually, so we can copy the rest of the configurations over from the Kali box we built earlier.
-set interfaces ethernet eth0 address 172.30.7.254/21
-set service ssh
-commit
-save
-exit 
+### VYOS configuration
+At the $ prompt, do the following to get into configuration mode.  <br>
+`configure` <br>
+At the # prompt, we’ll start setting the configuration, we'll set up the AdminNet first manually, so we can copy the rest of the configurations over from the Kali box we built earlier. <br>
+`set interfaces ethernet eth0 address 172.30.7.254/21` <br>
+`set service ssh` <br>
+`commit` <br>
+`save` <br>
+`exit` <br>
 You should now be back at the $prompt.  
 
 Move the SI-Router config scripts from the IA-Proxy to the SI-Router
