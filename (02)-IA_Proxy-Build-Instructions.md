@@ -14,6 +14,7 @@ During install, accept all defaults, only add **OpenSSH** during install.  Also 
 * Username: **user**
 * Password: **toor**
 
+### Configuring the IA_Proxy
 After the install finishes, disconnect the iso, reboot and log in as user.
 Once logged back in do the following. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sudo bash` <br>
@@ -35,7 +36,7 @@ NOTE: Take a snapshot of IA-Proxy this point, so you can revert if something goe
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the script menu select **1) IA Proxy** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Enter **y** to confirm. <br>
 
-The install will take a few minutes and will say “Installation Complete when it’s done. 
+The install will take a few minutes and will say “Installation Complete!" when it’s done. 
 
 Run the following to validate it build successfully.<br>
 
