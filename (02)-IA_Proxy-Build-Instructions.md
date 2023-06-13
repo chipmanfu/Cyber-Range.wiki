@@ -8,7 +8,7 @@
           * Set the Network Adaptor 1:  “**AdminNet**”
           * Set the Network Adaptor 2:  “**InternetOut**”
 
-During install, accept all defaults, only add** OpenSSH** during install.  Also use the following for initial server set up values;
+During install, accept all defaults, only add **OpenSSH** during install.  Also use the following for initial server set up values;
 * Your name:  **user**
 * Server name: **ia-proxy**
 * Username: **user**
