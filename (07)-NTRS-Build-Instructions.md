@@ -33,7 +33,7 @@ Open a terminal as root. (NOTE: you should be on the IA-Proxy VM) <br>
 Run the following (NOTE: you should be back on the NRTS-01 server) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user/Cyber-Range` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./ubuntubuild.sh` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**4) Not Red Team Server**", then enter “**y**” to confirm. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**4) Not Red Team Server (NRTS)**", then enter “**y**” to confirm. <br>
 **NOTE**: The script will ask for your cobalt strike license during this install.  Enter it when it does.  <br> 
 
 When it finishes, reboot <br>
