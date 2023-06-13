@@ -45,10 +45,10 @@ Open a terminal as root. (**NOTE**: you should be on the IA-Proxy VM) <br>
 
 **On the SI-Router** <br>
 We'll run the config Scripts on SI-Router <br>
-Open a terminal as root. (**Note**: you should now be back on the SI-Router VM)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/vyos/Scripts`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bash`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth1ServicesConfig.sh`
+Open a terminal as root. (**Note**: you should now be back on the SI-Router VM) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/vyos/Scripts` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bash` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth1ServicesConfig.sh` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth2GrayConfig.sh `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#NOTE: this script will take several minutes.. <br>
 
 **NOTE**: There are two unused scripts in this directory <br>
