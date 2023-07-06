@@ -40,7 +40,9 @@ When it finishes, reboot <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`shutdown -r now` <br>
 When it comes back up, log in as root and run the following two commands to set it up for red team build automation. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ssh-keygen`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#  Accept default key save location.  Then leave passphrase blank. <br>
+Next we'll set up SSH keys between the NRTS and the RootDNS server at 198.41.0.4, this enables DNS registration automation.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ssh-copy-id 198.41.0.4`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#  Use “**toor**” as the password. <br>
+Next we'll set up SSH keys between the NRTS and the CAServer at 180.1.1.50, this enables SSL cert automation.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ssh-copy-id 180.1.1.50`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#  Use “**toor**” as the password. <br>
 
 This completes the NRTS-01 install.
