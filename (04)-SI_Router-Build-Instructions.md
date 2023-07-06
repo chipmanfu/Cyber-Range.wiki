@@ -55,4 +55,6 @@ Open a terminal as root. (**Note**: you should now be back on the SI-Router VM) 
 **Eth0AdminConfig.sh** - this is in case you lose your Eth0 config. <br>
 **Eth3RangeWAN.sh** - This is an example script for setting up a connection to a target domain network.  This can be renamed and configured based on what you want to set up and what target domains you ultimately connect to this environment.
 
+This completes the SI-Router install, move on to the next system.
+
 
