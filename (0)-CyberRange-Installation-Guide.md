@@ -1,5 +1,5 @@
 ## Requirements:
-* Hypervisor (instructs are based on ESXI)
+* Hypervisor (instructions are based on ESXi)
 * Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
 * Commercial internet connection
 
