@@ -4,9 +4,17 @@
 * Commercial internet connection
 
 ## Overview
-This guide is designed to walk through installing the CyberRange.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  Additionally, the CyberRange is designed to automate Red Team or Opposing Forces (OPFOR) infrastructure builds.  There are several opinions on what the difference is between Red Team and OPFOR and rather than get into, I’ll just use the term OPFOR from here onward for... reasons.  
+This section discusses pre-req's (above) and an overview of the CyberRange.  To make sure we are talking the same language, I want to cover some basic cyber range terminology.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  The CyberRange is essentially a grayspace solution for a cyber range environment.  It provides common real world internet services like SSL, NTP, DNS, and global routing, but also includes several enhancements to help cyber exercise environments.  Here are some of the additional features that the CyberRange's grayspace provides;
+* Attack infastructure automation
+*  * Scripted deployment of redirectors, Cobalt Strike Teamservers, Payload hosting, and Phishing attacks
+*  * The script will also automatically handle domain name registration and getting CA signed SSL certs for your infastructure.
+* 150 hosted websites 
+*  * These are webscrapes of popular websites so you can have your blue space traffic agents set to browse to these sites for traffic stimulation.
+* External to Internal Email generator
+*  * This will send emails from 5-6 different domains like gmail.com, msn.com to a user provide list of blue space email addresses.
 
-The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks.  There are systems built-in to help automate attack infrastructure systems like redirectors, cobalt strike teamservers, phishing attacks, and payload hosts.  Additionally there are features to help generate Traffic to assist in creating a more realistic environment.  The CyberRange doesn’t provide a target domain, but provides the connection points and instructions on how to connect one.  Target Domains connect to the CyberRange the a similar fashion as any company or organization connects their network to the real internet.  It should have an edge router or firewall with a public IP and several systems behind a NAT.  
+
+The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks. The CyberRange is a Grayspace solution and doesn’t provide a target domain.  However, some lessons learned in build blue spaces and some guidance on building your blue spaces is included in the CyberRange documentation within the range.  Once you've installed it, within the CyberRange, browse to www.redbook.com for this.  It also explains how to connect a blue space to the CyberRange.  
 
 ## VM’s that make up the CyberRange. 
 * **RootDNS** - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
