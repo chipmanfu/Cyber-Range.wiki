@@ -56,24 +56,24 @@ Below is an overview of the build order, certain things need to be built first f
 
 **Build order**
 First we’ll build the IA-proxy, AdminNet-DHCP, and a Kali server.  Once these are built, the installation of the remaining servers will utilize the IA-proxy to access the real internet.
-1. AdminNet-DHCP
-2. IA-Proxy
-3. Kali
+1. AdminNet-DHCP [AdminNet-DHCP build instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(01)-AdminNet_DHCP-Build-Instructions)
+2. IA-Proxy [IA-Proxy Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(02)-IA_Proxy-Build-Instructions)
+3. Kali [Kali Build Instructinos](https://github.com/chipmanfu/Cyber-Range/wiki/(03)-Kali-Build-Instructions)
 
 Next, we build the SI-router to handle routing for the remaining servers.
 
-4. SI-Router
+4. SI-Router [SI-Router Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(04)-SI_Router-Build-Instructions)
 
 Then the Root DNS server
 
-5. Root DNS
+5. Root DNS [RootDNS Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(05)-RootDNS-Build-Instructions)
 
 Then the Certificate Authority so we can create the SSL certs needed for other builds.
 
-6. CA Server 
+6. CA Server [CA Server Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(06)-CA_Server-Build-Instructions)
 
 From here you can build out the rest in any order.  For simplicity, this guide will build them in the following order;
-* Web-Services
+* Web-Services 
 * NRTS
 * Traffic-EmailGen
 * Traffic-Webhost
