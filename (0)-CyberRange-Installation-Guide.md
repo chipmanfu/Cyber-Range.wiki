@@ -73,9 +73,9 @@ Then the Certificate Authority so we can create the SSL certs needed for other b
 6. CA Server [CA Server Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(06)-CA_Server-Build-Instructions)
 
 From here you can build out the rest in any order.  For simplicity, this guide will build them in the following order;
-* Web-Services 
-* NRTS
-* Traffic-EmailGen
-* Traffic-Webhost
+* Web-Services [Web-Services Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(08)-WebServices-Build-Instructions)
+* NRTS [NTRS Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(08)-NTRS-Build-Instructions)
+* Traffic-EmailGen [Traffic-EmailGen Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(09)-Traffic_EmailGen-Build-Instruction)
+* Traffic-Webhost [Traffic-Webhost Build Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(10)-Traffic_Webhost-Build-Instructions)
 
 Next, build out each VM according to the build instructions, make sure to follow this in order.
