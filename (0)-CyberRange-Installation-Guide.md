@@ -6,12 +6,12 @@
 ## Overview
 This section discusses pre-req's (above) and an overview of the CyberRange.  To make sure we are talking the same language, I want to cover some basic cyber range terminology.  For reference, the term grayspace will be considered the range “simulated internet” space and the term Target Domain is the blue space that will connect to the CyberRange.  The CyberRange is essentially a grayspace solution for a cyber range environment.  It provides common real world internet services like SSL, NTP, DNS, and global routing, but also includes several enhancements to help cyber exercise environments.  Here are some of the additional features that the CyberRange's grayspace provides;
 * Attack infastructure automation
-*  * Scripted deployment of redirectors, Cobalt Strike Teamservers, Payload hosting, and Phishing attacks
-*  * The script will also automatically handle domain name registration and getting CA signed SSL certs for your infastructure.
+     * Scripted deployment of redirectors, Cobalt Strike Teamservers, Payload hosting, and Phishing attacks
+     * The script will also automatically handle domain name registration and getting CA signed SSL certs for your infastructure.
 * 150 hosted websites 
-*  * These are webscrapes of popular websites so you can have your blue space traffic agents set to browse to these sites for traffic stimulation.
+     * These are webscrapes of popular websites so you can have your blue space traffic agents set to browse to these sites for traffic stimulation.
 * External to Internal Email generator
-*  * This will send emails from 5-6 different domains like gmail.com, msn.com to a user provide list of blue space email addresses.
+     * This will send emails from 5-6 different domains like gmail.com, msn.com to a user provide list of blue space email addresses.
 
 
 The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks. The CyberRange doesn’t provide a target domain.  However, some lessons learned in build blue spaces and some guidance on building your blue space is included in the CyberRange documentation within the range.  Once you've installed it, within the CyberRange, browse to www.redbook.com for this.  It also explains how to connect a blue space to the CyberRange.  
@@ -23,6 +23,8 @@ The CyberRange is designed to emulate a “fake internet” environment with a f
 * **IA-Proxy**- This will provide internet access to the real internet via a secondary NIC on all of the Grayspace VMs.  This secondary network is called the AdminNet network.
 * **AdminNet-DHCP** - This will provide IPs for all VM’s secondary NICs.
 * **Web-Services** - This VM will run the following common grayspace services in docker containers.
+     * **NTP Server** - This is an NTP server that resolves to several well known NTP servers, like pool.ntp.org, time.windows.com, nist.gov, etc.
+     * **Microsoft online test sites** - this resolves to a couple of websites microsoft uses to see if there windows OS is connected to the internet.
      * **dropbox.com** - This is an owncloud server to simulate an internet file sharing service.
      * **pastebin.com** - This is a hastebin server to simulate real world pastebin.com usage.
      * **redbook.com** - This is a BookStack server for CyberRange documentation. This site will contain documentation on the CyberRange along with how-to guides for using the CyberRange as well as advice for building Target Domains..
@@ -39,7 +41,7 @@ Once you’ve built the CyberRange, you can add whatever you want to the CyberRa
 ## Build Instructions 
 (This guide is designed for VMware ESXI, however it should be fairly straightforward to modify this guide for use with other virtualization solutions.)
 
-Build out the following VMware port groups on the ESXI server that will contain the CyberRange.
+Build out the following VMware Virtual Switches and port groups on the ESXI server that will contain the CyberRange.
 
 * **AdminNet** - Used for real internet access within the range as well as administrative tasks.
 * **Grayspace** - Used for most things, simulated internet.
