@@ -14,7 +14,7 @@ This section discusses pre-req's (above) and an overview of the CyberRange.  To 
 *  * This will send emails from 5-6 different domains like gmail.com, msn.com to a user provide list of blue space email addresses.
 
 
-The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks. The CyberRange is a Grayspace solution and doesn’t provide a target domain.  However, some lessons learned in build blue spaces and some guidance on building your blue spaces is included in the CyberRange documentation within the range.  Once you've installed it, within the CyberRange, browse to www.redbook.com for this.  It also explains how to connect a blue space to the CyberRange.  
+The CyberRange is designed to emulate a “fake internet” environment with a focus on manned cyber attacks. The CyberRange doesn’t provide a target domain.  However, some lessons learned in build blue spaces and some guidance on building your blue space is included in the CyberRange documentation within the range.  Once you've installed it, within the CyberRange, browse to www.redbook.com for this.  It also explains how to connect a blue space to the CyberRange.  
 
 ## VM’s that make up the CyberRange. 
 * **RootDNS** - Simulates real world DNS infrastructure, it will use the IPs of the 13 A-M real world root DNS servers.  Additionally it will use google’s DNS recursive server of 8.8.8.8.  This system will handle all your greyspace DNS needs.  When you build your Target Domains, set your external DNS to point to 8.8.8.8.  
