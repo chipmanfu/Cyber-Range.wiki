@@ -5,7 +5,7 @@
 * OS Image to use: **ubuntu-22.04-live-server-amd64.iso**
 * Guest OS Family: **linux**
 * Guest OS version: **Ubuntu (x64)**
-* Hardware settings:  **1 CPU / 2GB RAM / 40 GB HD  / 2 NIC**
+* Hardware settings:  **2 CPU / 4GB RAM / 40 GB HD  / 2 NIC**
      * Add 1 additional Network Adapter
           * Set the Network Adaptor 1:  “**AdminNet**”
           * Set the Network Adaptor 2:  “**ServicesNet**”
