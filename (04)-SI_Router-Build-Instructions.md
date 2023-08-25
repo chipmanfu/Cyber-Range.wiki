@@ -52,7 +52,7 @@ Open a terminal as root. (**Note**: you should now be back on the SI-Router VM) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth2GrayConfig.sh `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#NOTE: this script will take several minutes.. <br><br>
 **NOTE**: In some VYOS builds, this script may not work by just calling the script in the command line.  If you run into this, try the following method
 
-sg vyattacfg -c ./Eth1ServicesConfig.sh
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sg vyattacfg -c ./Eth1ServicesConfig.sh` <br>
 
 
 **NOTE**: There are two unused scripts in this directory <br>
