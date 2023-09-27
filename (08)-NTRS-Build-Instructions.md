@@ -8,7 +8,7 @@
 * Hardware settings:  **2 CPU / 4GB RAM / 40 GB HD  / 2 NIC**
      * Add 1 additional Network Adapter
           * Set the Network Adaptor 1:  “**AdminNet**”
-          * Set the Network Adaptor 2:  “**ServicesNet**”
+          * Set the Network Adaptor 2:  “**Grayspace**”
 
 During install, accept all defaults, only add **OpenSSH** during install.  Also use the following for initial values; <br>
 * Your name: **user**
