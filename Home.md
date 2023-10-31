@@ -20,9 +20,9 @@ The installation instructions are below;
 
 [Build Order 6 - CA_Server Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(06)-CA_Server-Build-Instructions)
 
-[Build Order 7 - NRTS Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(07)-NTRS-Build-Instructions)
+[Build Order 7 - WebServices Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(08)-WebServices-Build-Instructions)
 
-[Build Order 8 - WebServices Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(08)-WebServices-Build-Instructions)
+[Build Order 8 - NRTS Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(07)-NTRS-Build-Instructions)
 
 [Build Order 9 - Traffic_EmailGen Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(09)-Traffic_EmailGen-Build-Instruction)
 
