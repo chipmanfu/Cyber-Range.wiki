@@ -44,7 +44,7 @@ Save changes.
 Next, you need to set the DNS resolver <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`vi /etc/resolv.conf` <br>
 Set “resolve.conf”  to the following. <br>
-_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nameserver 8.8.8.8_
+_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nameserver 8.8.8.8_
 	
 Save Changes.
 
