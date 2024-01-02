@@ -1,5 +1,5 @@
 ### Build a Ubuntu 22 Server VM
-* VM name:  **CA_Server**
+* VM name:  **CA-Server**
 * OS Image to use: **ubuntu-22.04-live-server-amd64.iso**
 * Guest OS Family: **linux**
 * Guest OS version: **Ubuntu (x64)**
@@ -10,7 +10,7 @@
 
 During install, accept all defaults, only add **OpenSSH** during install.  Also use the following for initial values; 
 * Your name: **user**
-* Server name: **ca-proxy**
+* Server name: **ca-server**
 * Username: **user**
 * Password: **toor**
 After the install finishes, disconnect the iso, reboot and log in as User. <br>
