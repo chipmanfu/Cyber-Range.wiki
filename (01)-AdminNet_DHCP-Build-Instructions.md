@@ -1,7 +1,6 @@
 ### Build a Vyos router VM
 * VM name: **AdminNet-DHCP**
-* OS Image to use: **vyos-rolling-latest.iso** 
-* Available at (https://support.vyos.io/en/support/solutions/)
+* OS Image to use: **vyos-rolling-latest.iso** &nbsp;&nbsp;&nbsp;&nbsp;Available at (https://support.vyos.io/en/support/solutions/)
 * Guest OS Family: **linux**
 * Guest OS version: **Debian GNU/Linux 11 (64-bit)**
 * Hardware settings:  **1 CPU / 2GB RAM / 16 GB HD  / 1 NIC**
