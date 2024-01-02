@@ -1,6 +1,6 @@
 ### Build a Ubuntu 22 Server VM
 VM_Name:  **WebServices**
-* OS Image to use: **ubuntu-22.04-live-server-amd64.iso**
+* OS Image to use: **ubuntu-22.04-live-server-amd64.iso**   &nbsp;&nbsp;&nbsp;&nbsp;Available at (https://ubuntu.com/download/server)
 * Guest OS Family: **linux**
 * Guest OS version: **Ubuntu (x64)**
 * Hardware settings:  **1 CPU / 4GB RAM / 200 GB HD  / 2 NIC**
