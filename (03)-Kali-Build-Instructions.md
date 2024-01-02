@@ -1,5 +1,6 @@
 ### Build a Kali VM
-* OS Image to use: **kali-linux-2022.4-installer-amd64.iso** (or whatever the latest is)  Available at (https://www.kali.org/get-kali/#kali-platforms)
+* OS Image to use: **kali-linux-2022.4-installer-amd64.iso** (or whatever the latest is)  
+* * * Available at (https://www.kali.org/get-kali/#kali-platforms)
 * Guest OS Family: **linux**
 * Guest OS version: **Debian GNU/Linux 12 (64-bit)**
 * Hardware settings:  **1 CPU / 4GB RAM / 100 GB HD  / 2 NIC**
