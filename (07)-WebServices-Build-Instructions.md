@@ -35,10 +35,20 @@ Run the following.  (NOTE: You should be back on the WebServices VM) <br>
 When it finishes, reboot <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`shutdown -r now` <br>
 
-When it comes back up, on the Kali VM browse to the following sites to validate the Webservices VM is working;  
-* Note: make sure you remove the proxy settings from the Kali Browser
-* Note: Import the root CA and intermediate SSL certificates into your Kali browser.
+When it comes back up, on the Kali VM browse to the following sites to validate the Webservices VM is working.  However, we first need to import the CA-server's root and intermediate SSL certs and add that to the kali trust store.  Below are the steps to do this.
+**On Kali-01** <br>
+  Open a terminal and type in the following;
+  `cd /root`
+  `scp root@180.1.1.50:/root/ca/certs/ca.globalcert.com.crt.pem .`
+  `scp root@180.1.1.50:/root/ca/intermediate/certs/int.globalcert.com.crt.pem .`
+  Then open the Firefox browser and open settings.  Go to "Privacy & Security" and find "Certificates".  Then click "View Certificates.."
+  In the certificate Manager window - under the "Authorities" tab, click on "Import"
+    Navigate to /home/kali/ca.globalcert.com.crt.pem and click "open"
+  In the downloading certificate window - Check the box for "Trust this CA to identify Websites", then click "OK"
+  Repeat the above steps for the int.globalcert.com.crt.pem
 
+Now that we've imported these SSL certs, we should be able to navigate to the following websites hosted on the webservices VM.
+(Note: make sure you remove the proxy settings from the Kali Browser)
 * https://redbook.com
 * https://dropbox.com
 * https://pastebin.com
