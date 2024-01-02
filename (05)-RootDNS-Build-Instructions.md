@@ -10,7 +10,7 @@
 
 During install, accept all defaults, only add **OpenSSH** during install. Also use the following for initial server set up values;<br>
 * Your name:  **user**
-* Server name: **ia-proxy**
+* Server name: **rootdns**
 * Username: **user**
 * Password: **toor**
 After the install finishes, disconnect the iso, reboot. <br>
