@@ -28,7 +28,7 @@ After the reboot, log back in using user: **vyos** password: **toor**.
 ### VYOS configuration
 At the $ prompt, do the following to get into configuration mode.  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`configure` <br>
-At the # prompt, we’ll start setting the configuration, we'll set up the AdminNet first manually, so we can copy the rest of the configurations over from the Kali box we built earlier. <br>
+At the # prompt, we’ll start setting the configuration, we'll set up the AdminNet first manually, so we can copy the rest of the configurations over from the IA-Proxy. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set interfaces ethernet eth0 address 172.30.7.254/21` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set service ssh` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`commit` <br>
