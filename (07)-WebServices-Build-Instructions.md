@@ -47,7 +47,7 @@ When it comes back up, on the Kali VM browse to the following sites to validate 
   In the downloading certificate window - Check the box for "Trust this CA to identify Websites", then click "OK"<br>
   Repeat the above steps for the int.globalcert.com.crt.pem<br>
 
-Now that we've imported these SSL certs, we should be able to navigate to the following websites hosted on the webservices VM.
+Now that we've imported these SSL certs, we should be able to navigate to the following websites hosted on the webservices VM.<br>
 (Note: make sure you remove the proxy settings from the Kali Browser)
 * https://redbook.com
 * https://dropbox.com
