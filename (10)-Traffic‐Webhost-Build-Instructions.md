@@ -16,7 +16,7 @@ During install, accept all defaults, only add **OpenSSH** during install. Also u
 
 After the install finishes, disconnect the iso, reboot and log in as User. <br>
 
-Then from the commandline, we’ll set the root password and get the AdminNet IP. <br>
+Then from the commandline, we’ll set the root password and get the IP. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sudo bash` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`passwd` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ip a`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Take note of the first interfaces IP, should be like _172.30.0.x_ <br>
