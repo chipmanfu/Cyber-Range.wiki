@@ -2,7 +2,7 @@
 
 ### Build a Ubuntu 22 Server VM
 * VM Name: **NRTS-01**
-* OS Image to use: **ubuntu-22.04-live-server-amd64.iso**
+* OS Image to use: **ubuntu-22.04-live-server-amd64.iso**  &nbsp;&nbsp;&nbsp;&nbsp;Available at (https://ubuntu.com/download/server)
 * Guest OS Family: **linux**
 * Guest OS version: **Ubuntu (x64)**
 * Hardware settings:  **2 CPU / 4GB RAM / 40 GB HD  / 2 NIC**
