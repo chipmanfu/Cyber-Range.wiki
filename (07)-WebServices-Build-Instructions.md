@@ -30,7 +30,7 @@ Open a terminal as root. (**NOTE**: You should be on the IA-Proxy VM) <br>
 Run the following.  (NOTE: You should be back on the WebServices VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user/Cyber-Range` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./ubuntubuild.sh` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**5) Web Services**", then enter “**y**” to confirm. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the script menu select, “**4) Web Services**", then enter “**y**” to confirm. <br>
 	
 When it finishes, reboot <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`shutdown -r now` <br>
