@@ -35,7 +35,10 @@ Run the following.  (NOTE: You should be back on the WebServices VM) <br>
 When it finishes, reboot <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`shutdown -r now` <br>
 
-When it comes back up, on the Kali VM browse to the following sites to validate the Webservices VM is working;  (Note: make sure you remove the proxy settings from the Kali Browser) <br>
+When it comes back up, on the Kali VM browse to the following sites to validate the Webservices VM is working;  
+* Note: make sure you remove the proxy settings from the Kali Browser
+* Note: Import the root CA and intermediate SSL certificates into your Kali browser.
+
 * https://redbook.com
 * https://dropbox.com
 * https://pastebin.com
