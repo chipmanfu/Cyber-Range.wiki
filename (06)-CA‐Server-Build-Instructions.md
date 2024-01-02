@@ -20,7 +20,7 @@ Then from the commandline, we’ll set up a password for the root account <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`passwd`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# use **toor** for the password <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ip a`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# Take note of the first interfaces IP, should be like _172.30.0.x_ <br>
 
-### Copy the Cyber-Range folder from the IA-Proxy to the RootDNS server
+### Copy the Cyber-Range folder from the IA-Proxy to the CA-server server
 **On the IA-Proxy** <br>
 Open a terminal as root. (NOTE: You should be non the IA-Proxy) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user` <br>
