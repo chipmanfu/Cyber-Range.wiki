@@ -42,5 +42,5 @@ Log back in and check that the following files exist in the correct path. <br>
 * /root/scripts/certmaker.sh
 * /root/scripts/codesigncertmaker.sh
 
-This completes the CAServer install.
+This completes the CA-Server install.
 
