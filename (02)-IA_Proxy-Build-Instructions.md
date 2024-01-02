@@ -1,5 +1,5 @@
 ### Build a Ubuntu 22 Server VM
-* VM Name:  **IA_Proxy**
+* VM Name:  **IA-Proxy**
 * OS Image to use: **ubuntu-22.04.1-live-server-amd64.iso**
 * Guest OS Family: **linux**
 * Guest OS version: **Ubuntu (x64)**
@@ -14,7 +14,7 @@ During install, accept all defaults, only add **OpenSSH** during install.  Also 
 * Username: **user**
 * Password: **toor**
 
-### Configuring the IA_Proxy
+### Configuring the IA-Proxy
 After the install finishes, disconnect the iso, reboot and log in as user.
 Once logged back in do the following. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sudo bash` <br>
