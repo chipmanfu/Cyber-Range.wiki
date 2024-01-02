@@ -26,7 +26,7 @@ Open a terminal as root. (NOTE: You should be non the IA-Proxy) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`scp -r Cyber-Range/ user@172.30.0.x:/home/user`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# _172.30.0.x _is IP from CA-Server <br> <br>
 **On the CA-Server** <br>
-**NOTE**: Take a snapshot of CAServer at this point, so you can revert if something goes wrong with the build. <br>
+**NOTE**: Take a snapshot of CA-Server at this point, so you can revert if something goes wrong with the build. <br>
 After the snapshot continue on. (NOTE: you should be back on the CAServer VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/user/Cyber-Range` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./ubuntubuild.sh` <br>
