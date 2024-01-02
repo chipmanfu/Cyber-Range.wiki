@@ -38,7 +38,7 @@ When it finishes, reboot <br>
 When it comes back up, on the Kali VM browse to the following sites to validate the Webservices VM is working.  However, we first need to import the CA-server's root and intermediate SSL certs and add that to the kali trust store.  Below are the steps to do this.<br>
 **On Kali-01** <br>
   Open a terminal and type in the following;<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /root`<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/kali`<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`scp root@180.1.1.50:/root/ca/certs/ca.globalcert.com.crt.pem .`<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`scp root@180.1.1.50:/root/ca/intermediate/certs/int.globalcert.com.crt.pem .`<br>
   Then open the Firefox browser and open settings.  Go to "Privacy & Security" and find "Certificates".  Then click "View Certificates.."<br>
