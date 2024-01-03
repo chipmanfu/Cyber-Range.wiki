@@ -6,7 +6,7 @@
 * Hardware settings:  **1 CPU / 2GB RAM / 16 GB HD  / 1 NIC**
      * Set the Network Adaptor 1:  “**AdminNet**”
 
-Then start the VM, connect the ISO via CD-ROM and install vyos. <br>
+Build the VM and install vyos. <br>
 During install, accept all defaults.  Defaults are shown in [ ], just press enter to accept.
 
 ### VYOS initial set up
