@@ -2,7 +2,7 @@
 * VM name:  **RootDNS**
 * OS Image to use: **ubuntu-22.04-live-server-amd64.iso**   &nbsp;&nbsp;&nbsp;&nbsp;Available at (https://ubuntu.com/download/server)
 * Guest OS Family: **linux**
-* Guest OS version: **Ubuntu (x64)**
+* Guest OS version: **Ubuntu (x64)** (VMware)&nbsp;&nbsp;&nbsp;&nbsp; or **6.x 2.6 Kernel** (ProxMox)
 * Hardware settings:  **1 CPU / 4GB RAM / 20 GB HD  / 2 NIC**
      * Add 1 additional Network Adapter
           * Set the Network Adaptor 1:  “**AdminNet**”
