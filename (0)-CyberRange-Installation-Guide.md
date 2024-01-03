@@ -1,5 +1,5 @@
 ## Requirements:
-* Hypervisor (instructions are based on ESXi)
+* Hypervisor (instructions are based on ESXi or Proxmox)
 * Cobalt Strike License (if you want to take advantage of some attack infrastructure automation)
 * Commercial internet connection
 
@@ -38,10 +38,9 @@ Once you’ve built the CyberRange, you can add whatever you want to the CyberRa
 
 
 
-## Build Instructions 
-(This guide is designed for VMware ESXI, however it should be fairly straightforward to modify this guide for use with other virtualization solutions.)
+## Build Instructions - VMWare ESXI or ProxMox
 
-Build out the following VMware Virtual Switches and port groups on the ESXI server that will contain the CyberRange.
+Build out the following VMware Virtual Switches and port groups on ESXI or if ProxMox create Linux Bridges and use the names below in the comments. 
 
 * **AdminNet** - Used for real internet access within the range as well as administrative tasks.
 * **Grayspace** - Used for most things, simulated internet.
@@ -51,6 +50,10 @@ Build out the following VMware Virtual Switches and port groups on the ESXI serv
 * **InternetOut** - Provides internet access to the AdminNet through a proxy.  
      * Connect this port group to a physical NIC via Uplink on the ESXI server and connect that to your ISP internet connection. 
 
+## Build Instructions - ProxMox
+
+Create the following Linux Bridges in ProxMox
+* **
 ## Building the VMs.
 Below is an overview of the build order, certain things need to be built first for other things to work.
 
