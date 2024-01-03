@@ -2,7 +2,7 @@
 * VM name: **AdminNet-DHCP**
 * OS Image to use: **vyos-rolling-latest.iso** &nbsp;&nbsp;&nbsp;&nbsp;Available at (https://support.vyos.io/en/support/solutions/)
 * Guest OS Family: **linux**
-* Guest OS version: **Debian GNU/Linux 11 (64-bit)**&nbsp;&nbsp;&nbsp;&nbsp; or **6.x 2.6 Kernel (ProxMox)
+* Guest OS version: **Debian GNU/Linux 11 (64-bit)**&nbsp;&nbsp;&nbsp;&nbsp; or **6.x 2.6 Kernel** (ProxMox)
 * Hardware settings:  **1 CPU / 2GB RAM / 16 GB HD  / 1 NIC**
      * Set the Network Adaptor 1:  “**AdminNet**”
 
