@@ -4,7 +4,7 @@ This wiki provides instructions for installing the CyberRange.  Documentation re
 
 The installation instructions are below;
 
-[CyberRange Installation Guide](https://github.com/chipmanfu/Cyber-Range/wiki/(0)-CyberRange-Installation-Guide)
+[CyberRange Installation Guide](https://github.com/chipmanfu/Cyber-Range/wiki/CyberRange-Installation-Guide)
 
 * This covers Pre-Reqs and gives and overview to include the order in which to build the VM's.  Then below is a wiki page for installation instructions for each of the 10 VM's needed for the CyberRange Environment.
 
