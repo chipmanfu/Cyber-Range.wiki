@@ -43,7 +43,7 @@ Once you’ve built the CyberRange, you can add whatever you want to the CyberRa
 Note: Make sure that the host hypervisor has the current date/time.  This is crucial and the most reported issues when installing the CyberRange have traced back to VM's that were created that got inaccurate date/time from the host which results in initial builds unable to connect to linux repos.
 ESXI doesn't play nicely with consumer grade hardware, aka Intel NUCs, and doesn't get an accurate hwclock reading, then by default set the host system time to Jan 1, 2022 00:00:00 UTC and then does a hwclock sync to force the hardware to the same date, thanks VMware.
 
-Build out the following VMware Virtual Switches and port groups on ESXI or if ProxMox create Linux Bridges and use the names below in the comments. 
+Build out the following VMware Virtual Switches and port groups on ESXI or if ProxMox create Linux Bridges and use the names below in the comments.  Note if you are new to ProxMox - you will need to make sure you click "Apply Configuration" after adding the Linux Bridges. 
 
 * **AdminNet** - Used for real internet access within the range as well as administrative tasks.
 * **Grayspace** - Used for most things, simulated internet.
