@@ -14,7 +14,7 @@ The installation instructions are below;
 
 [Build Order 3 - Kali Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(03)-Kali-Build-Instructions)
 
-[Build Order 4 - SI_Router Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(04)-SI-Router-Build-Instructions)
+[Build Order 4 - SI_Router Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(04)-SI%E2%80%90Router-Build-Instructions)
 
 [Build Order 5 - RootDNS Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(05)-RootDNS-Build-Instructions)
 
