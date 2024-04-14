@@ -10,11 +10,11 @@ The installation instructions are below;
 
 [Build Order 1  - AdminNet_DCHP Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(01)-AdminNet_DHCP-Build-Instructions)
 
-[Build Order 2 - IA_Proxy Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(02)-IA_Proxy-Build-Instructions)
+[Build Order 2 - IA_Proxy Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(02)-IA%E2%80%90Proxy-Build-Instructions)
 
 [Build Order 3 - Kali Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(03)-Kali-Build-Instructions)
 
-[Build Order 4 - SI_Router Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(04)-SI_Router-Build-Instructions)
+[Build Order 4 - SI_Router Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(04)-SI-Router-Build-Instructions)
 
 [Build Order 5 - RootDNS Instructions](https://github.com/chipmanfu/Cyber-Range/wiki/(05)-RootDNS-Build-Instructions)
 
