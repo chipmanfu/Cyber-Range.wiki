@@ -30,7 +30,7 @@ At the $ prompt, do the following to get into configuration mode. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`configure` <br>
 At the # prompt, we’ll start setting the configuration. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set interfaces ethernet eth0 address 172.30.0.1/21` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21 subnet-id 1` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21 range 1 start 172.30.0.3`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`set service dhcp-server shared-network-name adminnet subnet 172.30.0.0/21 range 1 stop 172.30.7.253` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`commit` <br>
