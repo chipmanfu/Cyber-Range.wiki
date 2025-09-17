@@ -40,7 +40,6 @@ Log back in and check that the following files exist in the correct path. <br>
 * /root/ca/intermediate/certs/chain.globalcert.com.crt.pem
 * /root/ca/intermediate/certs/int.globalcert.com.crt.pem
 * /root/scripts/certmaker.sh
-* /root/scripts/codesigncertmaker.sh
 
 This completes the CA-Server install.
 
