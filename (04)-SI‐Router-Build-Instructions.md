@@ -49,16 +49,16 @@ We'll run the config Scripts on SI-Router <br>
 Open a terminal as root. (**Note**: you should now be back on the SI-Router VM) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd /home/vyos/Scripts` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bash` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth1ServicesConfig.sh` <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth2GrayConfig.sh `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#NOTE: this script will take several minutes.. <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth2ServicesConfig.sh` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`./Eth3GrayConfig.sh `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#NOTE: this script will take several minutes.. <br><br>
 **NOTE**: In some VYOS builds, this script may not work by just calling the script in the command line.  If you run into this, try the following method
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sg vyattacfg -c ./Eth1ServicesConfig.sh` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sg vyattacfg -c ./Eth2ServicesConfig.sh` <br>
 
 
 **NOTE**: There are two unused scripts in this directory <br>
 **Eth0AdminConfig.sh** - this is in case you lose your Eth0 config. <br>
-**Eth3RangeWAN.sh** - This is an example script for setting up a connection to a target domain network.  This can be renamed and configured based on what you want to set up and what target domains you ultimately connect to this environment.
+**Eth1RangeWAN.sh** - This is an example script for setting up a connection to a target domain network.  This can be renamed and configured based on what you want to set up and what target domains you ultimately connect to this environment.
 
 This completes the SI-Router install, move on to the next system.
 
