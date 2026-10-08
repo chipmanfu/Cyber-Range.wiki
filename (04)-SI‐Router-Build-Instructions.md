@@ -6,9 +6,10 @@
 * Hardware settings:  **1 CPU / 4GB RAM / 16 GB HD  / 4 NIC**
      * Add 3 additional Network Adapters
           * Set Network Adaptor 1:  **“AdminNet”**
-          * Set Network Adaptor 2: **“ServicesNet”**
-          * Set Network Adaptor 3: **“GraySpace”**
-          * Set Network Adaptor 4: **“RangeWAN”** 
+          * Set Network Adaptor 2: **“RangeWAN”** 
+          * Set Network Adaptor 3: **“ServicesNet”**
+          * Set Network Adaptor 4: **“GraySpace”**
+      
 	
 Then start the VM, connect the ISO via CD-ROM and install vyos.
 During install, accept all defaults.  Defaults are shown in [ ], just press enter to accept.
